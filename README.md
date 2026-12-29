@@ -39,15 +39,15 @@
 
 ### 🌟 Featured Projects
 
-| Project | Highlights & Stack | Links |
-| :--- | :--- | :--- |
-| **Genie Light** | Full-stack B2B lighting platform (300+ products, 500+ SKU variants) & CMS dashboard with case studies, specs, and orders · `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL` | [Live Site](https://genie-light.vercel.app/) · [Admin Demo](https://genie-light-admin.vercel.app/) *(pre-filled)* |
-| **Pysix** | Production web platform featuring **in-place visual editors** for careers & insights pages · `Next.js` `TypeScript` `Tailwind CSS` | [Live Site](https://pysix.vercel.app/) |
-| **Ignite & Grow** | Custom-domain responsive business platform built for performance & clean hierarchy · `Next.js` `Responsive UI` | [Live Site](https://ignite-grow.com/) |
-| **Elpharaana** | 3-portal hospitality & branch compliance ecosystem (Customer, Admin & Brand Owner dashboards) · `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL` | [Live Site](https://elpharaana.vercel.app/) · [Admin Demo](https://admin-elpharaana.vercel.app/) · [Owner Demo](https://owner-elpharaana.vercel.app/) |
-| **Blasters** | Gamified Red vs. Blue e-commerce storefront with faction enlistment keys, leaderboard & decoupled CMS · `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL` | [Live Site](https://blasters-web.vercel.app/) · [CMS Demo](https://blasters-cms.vercel.app/) |
-| **EL-Moasser** | Interactive browser-based **2D educational games** for digital learning e-books · `JavaScript` `HTML5` `CSS3` | [Sample 1](https://storage.gps.com.eg/e-book/105830182/index.html) · [Sample 2](https://storage.gps.com.eg/e-book/27836966/index.html) · [Sample 3](https://storage.gps.com.eg/e-book/98896125/index.html) |
-| **Client WordPress Sites** | Responsive business sites with client-editable templates · `WordPress` `Elementor` | [EGY Logistics](https://egylogistics.com/) · [My Primo Lab](https://myprimolab.com/) · [Royal Tools](https://royaltools-eg.com/) |
+| Project                    | Highlights & Stack                                                                                                                                                                     | Links                                                                                                                                                                                                      |
+| :------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Genie Light**            | Full-stack B2B lighting platform (300+ products, 500+ SKU variants) & CMS dashboard with case studies, specs, and orders · `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL` | [Live Site](https://genie-light.vercel.app/) · [Admin Demo](https://genie-light-admin.vercel.app/) _(pre-filled)_                                                                                          |
+| **Pysix**                  | Production web platform featuring **in-place visual editors** for careers & insights pages · `Next.js` `TypeScript` `Tailwind CSS`                                                     | [Live Site](https://pysix.vercel.app/)                                                                                                                                                                     |
+| **Ignite & Grow**          | Custom-domain responsive business platform built for performance & clean hierarchy · `Next.js` `Responsive UI`                                                                         | [Live Site](https://ignite-grow.com/)                                                                                                                                                                      |
+| **Elpharaana**             | 3-portal hospitality & branch compliance ecosystem (Customer, Admin & Brand Owner dashboards) · `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL`                            | [Live Site](https://elpharaana.vercel.app/) · [Admin Demo](https://admin-elpharaana.vercel.app/) · [Owner Demo](https://owner-elpharaana.vercel.app/)                                                      |
+| **Blasters**               | Gamified Red vs. Blue e-commerce storefront with faction enlistment keys, leaderboard & decoupled CMS · `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL`                    | [Live Site](https://blasters-web.vercel.app/) · [CMS Demo](https://blasters-cms.vercel.app/)                                                                                                               |
+| **EL-Moasser**             | Interactive browser-based **2D educational games** for digital learning e-books · `JavaScript` `HTML5` `CSS3`                                                                          | [Sample 1](https://storage.gps.com.eg/e-book/105830182/index.html) · [Sample 2](https://storage.gps.com.eg/e-book/27836966/index.html) · [Sample 3](https://storage.gps.com.eg/e-book/98896125/index.html) |
+| **Client WordPress Sites** | Responsive business sites with client-editable templates · `WordPress` `Elementor`                                                                                                     | [EGY Logistics](https://egylogistics.com/) · [My Primo Lab](https://myprimolab.com/) · [Royal Tools](https://royaltools-eg.com/)                                                                           |
 
 > **Tip for recruiters:** Admin & Owner demo dashboards above are pre-filled with demo credentials — just click **Sign In** to explore.
 
@@ -79,6 +79,19 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
 </p>
+
+---
+
+### 😹 Fun Fact
+
+I once solved the world's oldest question with a single line of JavaScript:
+
+```javascript
+// Which came first: the chicken or the egg?
+console.log(['🥚', '🐣', '🐥', '🐔'].sort())
+
+>>> [ '🐔', '🐣', '🐥', '🥚' ]
+```
 
 ---
 
