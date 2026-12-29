@@ -1,5 +1,9 @@
 <h1 align="center">Hi, I'm Remon Hany 👋</h1>
 
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWl0ajRoZmptczRzZHc4Znk5MWJkeDdzZmh0eGRuMThvMHN0Zms5NSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/2zeji2UedvZzvIZ45N/giphy.gif" alt="Waving GIF" />
+</div>
+
 <p align="center">
   <strong>Web Developer &nbsp;|&nbsp; React.js · Next.js · TypeScript · Prisma · PostgreSQL</strong>
 </p>
