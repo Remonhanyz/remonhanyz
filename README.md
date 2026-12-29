@@ -81,5 +81,7 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Remonhanyz&locale=en&hide_title=false&layout=compact&card_width=340&langs_count=6&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Remonhanyz&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="155" alt="Top Languages" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com/?user=Remonhanyz&theme=tokyonight&hide_border=true" height="155" alt="GitHub Streak" />
 </div>
